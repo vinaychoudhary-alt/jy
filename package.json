@@ -1,0 +1,13 @@
+{
+  "name": "joveo-gap-agent",
+  "version": "2.0.0",
+  "description": "Joveo Supply Gap Agent — AI-powered publisher prospecting with server-side Gmail send-as and contract-attachment automation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
